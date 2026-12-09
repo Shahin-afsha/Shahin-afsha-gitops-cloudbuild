@@ -15,7 +15,7 @@
 
 terraform {
   backend "gcs" {
-    bucket = "PROJECT_ID-tfstate"
+    bucket = "project-d5399388-10af-4a37-956-tfstate"
     prefix = "env/dev"
   }
 }
